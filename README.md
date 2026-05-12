@@ -2,7 +2,6 @@
 
 Dev Forum is an online platform where software developers can showcase their portfolios, bid on projects, and connect with recruiters to get hired.
 
-<img alt='screenshot' src='https://mir-s3-cdn-cf.behance.net/project_modules/fs_webp/508a45121098563.68c131f10f6fb.png' />
 
 ## Stack
 
@@ -10,15 +9,6 @@ Dev Forum is an online platform where software developers can showcase their por
 - Shadcn/UI
 - Tailwind CSS
 - Prisma/Postgres
-
-## Setup & Installation
-
-### Clone the repository
-
-```cmd
-git clone https://github.com/saifulshihab/dev-forum.git
-cd dev-forum
-```
 
 ### Install dependencies
 
@@ -71,6 +61,3 @@ npm run build
 npm start
 ```
 
-### Live
-
-https://dev-forum-rho.vercel.app
